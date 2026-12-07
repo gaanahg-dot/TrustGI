@@ -1,0 +1,69 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Uploaded files and datasets
+/uploads/
+/datasets/
+!/frontend/src/pages/datasets/
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.pkl
+
+# Allow TrustGI's trained CNN model
+!backend/saved_models/cnn/resnet50_gi.pt
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python packaging
+build/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local project configuration
+.sf/
+# Keep frontend datasets source code
+!frontend/
+!frontend/src/
+!frontend/src/pages/
+!frontend/src/pages/datasets/
+!frontend/src/pages/datasets/**
+# Runtime-generated TrustGI data
+backend/storage/uploads/
+backend/storage/reports/
