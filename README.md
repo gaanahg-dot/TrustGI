@@ -163,19 +163,6 @@ Visit **`http://127.0.0.1:5173`** in your browser.
 
 ---
 
-## 7. Demo Accounts & Role-Based Access Control
 
-TrustGI includes pre-seeded accounts representing distinct healthcare stakeholders:
-
-| Role | Email | Password | Responsibilities |
-| :--- | :--- | :--- | :--- |
-| **Administrator** | `admin@trustgi.org` | `TrustGI@2026` | Full governance, model rollback, deployment approvals |
-| **Expert Reviewer** | `expert@trustgi.org` | `TrustGI@2026` | Adjudicates disagreements, verifies active learning labels |
-| **Researcher** | `researcher@trustgi.org` | `TrustGI@2026` | Ingests frames, executes robustness experiments, audits drift |
-
-*(Users can also switch active simulated roles instantly using the top-right header menu).*
-
----
-
-## 8. License & Attribution
+## 7. License & Attribution
 TrustGI is developed for academic artificial intelligence research and clinical decision-support evaluation. All algorithmic components follow reproducible, open-science protocols.
